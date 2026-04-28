@@ -72,7 +72,7 @@ const styles = {
     borderRadius: 8,
     border: 'none',
     cursor: 'pointer',
-    background: '#6c63ff',
+    background: '#6c63fc',
     color: '#fff',
   } as React.CSSProperties,
 
@@ -195,7 +195,7 @@ export function PaymentFormWeb({
         disabled={isDisabled}
         style={{ ...styles.button, ...(isDisabled ? styles.buttonDisabled : {}) }}
       >
-        {loading ? 'Procesando…' : 'Pagar'}
+        {loading ? 'Procesando…' : 'Pagar Ahora :)'}
       </button>
 
       {/* Resultado */}
