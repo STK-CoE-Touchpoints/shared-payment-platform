@@ -195,7 +195,7 @@ export function PaymentFormWeb({
         disabled={isDisabled}
         style={{ ...styles.button, ...(isDisabled ? styles.buttonDisabled : {}) }}
       >
-        {loading ? 'Procesando…' : 'Pagar'}
+        {loading ? 'Procesando…' : 'Pagar Ahora!'}
       </button>
 
       {/* Resultado */}
