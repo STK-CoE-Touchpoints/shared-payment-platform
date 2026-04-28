@@ -72,7 +72,7 @@ const styles = {
     borderRadius: 8,
     border: 'none',
     cursor: 'pointer',
-    background: '#6c63ff',
+    background: 'green',
     color: '#fff',
   } as React.CSSProperties,
 
