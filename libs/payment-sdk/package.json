@@ -1,0 +1,7 @@
+{
+  "name": "@shared-payment-platform/payment-sdk",
+  "version": "1.0.0",
+  "license": "MIT",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts"
+}

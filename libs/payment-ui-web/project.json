@@ -1,0 +1,35 @@
+{
+  "name": "payment-ui-web",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "sourceRoot": "libs/payment-ui-web/src",
+  "prefix": "shared-payment-platform",
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/payment-ui-web",
+        "tsConfig": "libs/payment-ui-web/tsconfig.lib.json",
+        "packageJson": "libs/payment-ui-web/package.json",
+        "main": "libs/payment-ui-web/src/index.ts",
+        "assets": ["libs/payment-ui-web/*.md"]
+      }
+    },
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "tsc --noEmit -p libs/payment-ui-web/tsconfig.lib.json",
+        "cwd": "."
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "echo '[payment-ui-web] lint: no linter configured. Add eslint to enable this target.'",
+        "cwd": "."
+      }
+    }
+  },
+  "tags": ["type:ui", "platform:web", "scope:shared"]
+}

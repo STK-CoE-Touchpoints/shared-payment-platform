@@ -1,0 +1,11 @@
+{
+  "name": "@shared-payment-platform/payment-ui-native",
+  "version": "1.0.0",
+  "license": "MIT",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-native": ">=0.73.0"
+  }
+}

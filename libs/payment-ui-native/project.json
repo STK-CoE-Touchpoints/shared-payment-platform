@@ -1,0 +1,35 @@
+{
+  "name": "payment-ui-native",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "sourceRoot": "libs/payment-ui-native/src",
+  "prefix": "shared-payment-platform",
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/payment-ui-native",
+        "tsConfig": "libs/payment-ui-native/tsconfig.lib.json",
+        "packageJson": "libs/payment-ui-native/package.json",
+        "main": "libs/payment-ui-native/src/index.ts",
+        "assets": ["libs/payment-ui-native/*.md"]
+      }
+    },
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "tsc --noEmit -p libs/payment-ui-native/tsconfig.lib.json",
+        "cwd": "."
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "echo '[payment-ui-native] lint: no linter configured. Add eslint to enable this target.'",
+        "cwd": "."
+      }
+    }
+  },
+  "tags": ["type:ui", "platform:native", "scope:shared"]
+}

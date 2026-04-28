@@ -1,0 +1,31 @@
+{
+  "name": "shared-payment-platform",
+  "version": "1.0.0",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "build:sdk": "nx build payment-sdk",
+    "build:web": "nx build payment-ui-web",
+    "build:native": "nx build payment-ui-native",
+    "build:all": "nx run-many --target=build --all",
+    "typecheck": "nx run-many --target=typecheck --all",
+    "typecheck:sdk": "nx typecheck payment-sdk",
+    "typecheck:web": "nx typecheck payment-ui-web",
+    "typecheck:native": "nx typecheck payment-ui-native",
+    "lint": "nx run-many --target=lint --all"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-native": "^0.73.0"
+  },
+  "devDependencies": {
+    "@nx/js": "^19.0.0",
+    "@nx/react": "^19.0.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@types/react-native": "^0.73.0",
+    "nx": "^19.0.0",
+    "typescript": "^5.4.0"
+  }
+}

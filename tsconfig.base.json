@@ -1,0 +1,31 @@
+{
+  "compileOnSave": false,
+  "compilerOptions": {
+    "rootDir": ".",
+    "sourceMap": true,
+    "declaration": false,
+    "moduleResolution": "node",
+    "emitDecoratorMetadata": true,
+    "experimentalDecorators": true,
+    "importHelpers": true,
+    "target": "ES2020",
+    "module": "ESNext",
+    "lib": ["ES2020", "dom"],
+    "skipLibCheck": true,
+    "skipDefaultLibCheck": true,
+    "baseUrl": ".",
+    "strict": true,
+    "paths": {
+      "@shared-payment-platform/payment-sdk": [
+        "libs/payment-sdk/src/index.ts"
+      ],
+      "@shared-payment-platform/payment-ui-web": [
+        "libs/payment-ui-web/src/index.ts"
+      ],
+      "@shared-payment-platform/payment-ui-native": [
+        "libs/payment-ui-native/src/index.ts"
+      ]
+    }
+  },
+  "exclude": ["node_modules", "tmp", "dist"]
+}

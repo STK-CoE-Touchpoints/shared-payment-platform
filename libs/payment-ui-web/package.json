@@ -1,0 +1,11 @@
+{
+  "name": "@shared-payment-platform/payment-ui-web",
+  "version": "1.0.0",
+  "license": "MIT",
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  }
+}

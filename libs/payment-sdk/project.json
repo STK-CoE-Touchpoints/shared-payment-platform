@@ -1,0 +1,35 @@
+{
+  "name": "payment-sdk",
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "projectType": "library",
+  "sourceRoot": "libs/payment-sdk/src",
+  "prefix": "shared-payment-platform",
+  "targets": {
+    "build": {
+      "executor": "@nx/js:tsc",
+      "outputs": ["{options.outputPath}"],
+      "options": {
+        "outputPath": "dist/libs/payment-sdk",
+        "tsConfig": "libs/payment-sdk/tsconfig.lib.json",
+        "packageJson": "libs/payment-sdk/package.json",
+        "main": "libs/payment-sdk/src/index.ts",
+        "assets": ["libs/payment-sdk/*.md"]
+      }
+    },
+    "typecheck": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "tsc --noEmit -p libs/payment-sdk/tsconfig.lib.json",
+        "cwd": "."
+      }
+    },
+    "lint": {
+      "executor": "nx:run-commands",
+      "options": {
+        "command": "echo '[payment-sdk] lint: no linter configured. Add eslint to enable this target.'",
+        "cwd": "."
+      }
+    }
+  },
+  "tags": ["type:sdk", "scope:shared"]
+}
