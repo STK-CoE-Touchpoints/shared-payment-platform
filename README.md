@@ -2,6 +2,8 @@
 
 Monorepo Nx con librerías compartidas de pagos, diseñado para ser consumido desde otros repositorios mediante **Git Submodules**.
 
+Parte de [github.com/STK-CoE-Touchpoints](https://github.com/STK-CoE-Touchpoints)
+
 > **Demo técnica** — la lógica de pagos es simulada. No se conecta a ninguna pasarela real.
 
 ---
@@ -96,14 +98,14 @@ npx nx build payment-ui-native
 Desde el repositorio consumidor:
 
 ```bash
-git submodule add https://github.com/<org>/shared-payment-platform.git shared-payment-platform
+git submodule add https://github.com/STK-CoE-Touchpoints/shared-payment-platform.git shared-payment-platform
 git submodule update --init --recursive
 ```
 
 ### 2. Clonar un repo que ya tiene el submodule configurado
 
 ```bash
-git clone --recurse-submodules https://github.com/<org>/mi-app-consumidora.git
+git clone --recurse-submodules https://github.com/STK-CoE-Touchpoints/web-payment-demo.git
 
 # O si ya clonaste sin submodules:
 git submodule update --init --recursive
@@ -143,7 +145,7 @@ git commit -m "chore: update shared-payment-platform submodule"
 ```
 
 > Si usas Webpack, Vite o Metro, también debes configurar el alias del bundler.
-> Ver ejemplos en [`docs/bundler-aliases.md`](#configuración-por-bundler) al final de este documento.
+> Ver ejemplos en los archivos de configuración de cada proyecto consumidor.
 
 ---
 
